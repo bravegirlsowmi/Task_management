@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #6a7bd8, #7b4bb7);
+}
+
+.app {
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.card {
+    background: #eee;
+    padding: 30px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background: #6a7bd8;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5a6bc0;
+}
+
+.filters button {
+    background: #ccc;
+    color: black;
+}
+
+li {
+    list-style: none;
+    background: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}

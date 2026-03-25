@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="card">
+
+        <h1>Task Manager</h1>
+
+        <input type="text" id="taskName" placeholder="Enter task name">
+        <input type="text" id="taskDesc" placeholder="Enter description">
+
+        <button id="addTaskBtn">+ Add Task</button>
+
+        <input type="text" id="searchBox" placeholder="🔍 Search tasks...">
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('Pending')">Pending</button>
+            <button onclick="filterTasks('Completed')">Completed</button>
+        </div>
+
+        <p id="taskCount"></p>
+
+        <ul id="taskList"></ul>
+
+    </div>
+</div>
+
+<!-- ❌ NO module -->
+<script src="app.js"></script>
+
+</body>
+</html>
